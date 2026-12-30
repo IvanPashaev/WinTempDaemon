@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WinTempDaemon.vcxproj" Id="8877072b-9e75-4649-9e68-56dc124f8c9c" />
+</Solution>
